@@ -22,7 +22,7 @@ public class ControleDeVendasDeLojaDeRoupas {
             System.out.println("Qual produto você quer? [1- Camiseta, 2- Calça Jeans, 3- Jaqueta, 4- Boné]:");
             int produto = sc.nextInt();
             if(produto == -1){
-                System.out.println("----------PROGRAMA ENCERRADO-----------");
+                System.out.println("----------PROGRAMA TERMINADO-----------");
                 break;
             }
             System.out.println("Quantas você quer: ");
